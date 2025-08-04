@@ -26,7 +26,3 @@ A simple to-do list app built with HTML, CSS, and JavaScript.
 ## Storage
 
 The app uses the Local Storage API to store tasks locally in the browser. This means that tasks are stored on the client-side and are not sent to a server. When the page is closed, the tasks are retained and will be displayed again when the page is reopened.
-
-## Contributing
-
-Pull requests and issues are welcome! If you'd like to contribute to this project, please fork the repository and submit a pull request with your changes.
